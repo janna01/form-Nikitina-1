@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const TELEGRAM_CHAT_ID = "-4801540981";
 
         const text = `Сообщение полученное с сайта:
-Имя: ${name}
+Имя: ${username}
 Почта: ${email}
 Сообщение: ${message}`;
 
