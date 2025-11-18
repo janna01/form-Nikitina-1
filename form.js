@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-    const form = document.getElementById("contactForm");
+    const form = document.getElementById("registrationForm");
 
     form.addEventListener("submit", async (e) => {
         e.preventDefault();
@@ -11,8 +11,8 @@ document.addEventListener("DOMContentLoaded", () => {
         const TELEGRAM_BOT_TOKEN = "7990014475:AAE_GImGFDvY-z_XA1JY99t9h1bknDgK0iY";
         const TELEGRAM_CHAT_ID = "-4801540981";
 
-        const text = `Сообщение полученное с сайта:
-Имя: ${username}
+        const text = `Сообщение с сайта:
+Имя: ${name}
 Почта: ${email}
 Сообщение: ${message}`;
 
